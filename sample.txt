@@ -1,0 +1,3 @@
+Hello, Go!
+This is line two.
+Learning file I/O is fun.
